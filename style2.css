@@ -1,0 +1,125 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+
+
+nav{
+      background-color: aliceblue;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      position: fixed;
+      width: 100%;
+}
+
+.nav-links a{
+      margin: 15px;
+}
+
+.hero-section{
+    background-image: url(architect.jpg);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+span{
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+}
+
+.gallery-section{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.gallery-photo{
+    width: 22.5%;
+    margin-top: 50px;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.gallery-photo img{
+    width: 100%;
+
+}
+
+.gallery-section p{
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 5px;
+}
+
+.about{
+    padding: 30px;
+    margin-bottom:50px ;
+}
+
+.teams{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 100px;
+}
+
+.team-box{
+    width: 22%;
+    background-color: rgb(243, 238, 238);
+    
+
+}
+
+.team-box img{
+    width: 100%;
+}
+.team-box button{
+    padding: 15px;
+    width: 100%;
+    background-color: rgba(255, 0, 34, 0.548);
+    border: none;
+}
+
+.teams p{
+    margin-top: 15px;
+}
+.teams h4{
+    margin-top: 10px;
+}
+
+.CONTACT input{
+width: 100%;
+padding: 10px;
+margin-top: 30px;
+margin-bottom: 10px;
+
+}
+
+.masaage button{
+    color: white;
+    background-color: black;
+    border: none;
+   
+    padding: 15px;
+    margin-left: 30px;
+    margin-bottom: 40px;
+}
+
+.image{
+    width: 100%;
+}
+
+footer{
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+}
